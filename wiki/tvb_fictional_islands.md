@@ -575,6 +575,18 @@ Not much is known about the Na Sa Islands.
 
 Explicitly NOT an island that appeared in the show.
 
+## Unverifiable Islands
+* 穩里梧島 (Wen Li Wu Island)[^sohu1]
+* 伊佢吾島 (Yi Qu Wu Island)[^sohu1]
+* 舒佐梧島 (Shu Zuo Wu Island)[^sohu1]
+* 生全梧島 (Sheng Quan Wu Island)[^sohu1]
+* 非梧島 (Fei Wu Island)[^sohu2]
+* 大有色狼島 (Big Pervert Island)[^threads1]
+* 神魂顛島 (Shen Hun Dian Island)[^threads2]
+* 吹毛求疵群島 (Chui Mao Qiu Ci Island)[^threads2]
+* 血洗梧島 (Xue Xi Wu Island)[^threads2]
+* 里蒂峨梧島 (Li Di E Wu Island)[^threads2]
+
 ## References
 
 [^1]: <https://zh.wikiversity.org/zh-hk/%E6%84%9B%C2%B7%E5%9B%9E%E5%AE%B6%E4%B9%8B%E9%96%8B%E5%BF%83%E9%80%9F%E9%81%9E%E8%A7%92%E8%89%B2%E5%88%97%E8%A1%A8>
@@ -647,3 +659,7 @@ Explicitly NOT an island that appeared in the show.
 [^2862]: Episode 2862, <https://youtu.be/tgP-TImdzkI>
 [^eniwudao]: Episode unknown, <https://www.threads.com/@hey.i.wannabe.a.wannabe/post/DYWt2-Lk8MC>
 [^quizchl]: <https://web.archive.org/web/20260725041127/https://tvb.app.do/quiz_chl>
+[^sohu1]: <https://sohu.com/a/792049076_121836691>
+[^sohu2]: <https://sohu.com/a/791619091_121836691>
+[^threads1]: <https://www.threads.com/@annachick2025/post/DT9wrpfDyNY>
+[^threads2]: <https://www.threads.com/@chantilly_chanson/post/DbiHIETgP1Q?slof=1>
