@@ -13,22 +13,40 @@ The coat of arms of Island de Orange[^0430]
 
 Island de Orange (Chinese: 橙不忍島) is a fictional island country. It speaks both Cantonese and English. It has a prison.[^0430]
 
+The island is known for a certain type of orange, which is considered to be sacred.[^0430] These oranges have been exported to other regions due to their appeal.[^77t]
+
 The island is said to only have two chefs.
 
 ### Politics
 
-Importing orange products is prohibited and is liable to life imprisonment, as a certain type of orange is considered to be sacred in the country.[^0430] However, tangerines are allowed.
+Importing orange products is prohibited by Article 88 of the Supreme Penal Code[^77t], and is liable to being blacklisted from the island[^77t] or even life imprisonment[^0430]. However, tangerines are allowed.
+
+#### Corruption
+
+While nine out of ten prisoners on the island face violent repercussions, paying prisoners were treated differently.[^77t]
 
 ## 古里梧島 (Gu Li Wu Dao)
+
+![](https://github.com/user-attachments/assets/69a8fe88-6bae-4a75-a4ca-9e4de3be4fbb)
+
+Museum[^77t]
 
 [^0949]
 Gu Li Wu Dao (Chinese: 古里梧島) is a fictional island. It participated in a match and you can puchase awards there. Allegedly it invented the most generic AI product ever.[^2030]
 
 The island is known for its strong economy as well as its expertise in landmark restoration.[^2829]
 
+There is a museum, the "古里梧島博物館", which houses the "夏威夷之心" bracelet, often confused with Hawaiian stuffed-crust pizza due to similarities in naming. Notably, the museum utilises a self-destruction device that activates after 10 seconds of detecting theft.[^77t]
+
 ### Culture
 
 Gu Li Wu Dao is home to a temple with brittle walls; even a phone flashlight could cause them to crumble. Only the perpetrators are allowed to fix the walls; an alternative method of fulfilling the ritual is to consume tarantulas.[^2829]
+
+### Politics
+
+Gu Li Wu Dao operates an international court.[^77t]
+
+Those who have "rendered distinguished service" in Gu Li Wu Dao may enjoy criminal immunity.[^77t]
 
 ## 昆里梧島 (Kun Li Wu Dao)
 
@@ -570,6 +588,21 @@ Not much is known about Xin Xin Wan, except that it is remote and that the islan
 
 Not much is known about the Na Sa Islands.
 
+## 岳畢群島 (Yue Bi Islands)
+[^77t]
+
+Not much is known about the Yue Bi Islands.
+
+Known for its food and entertainment among family tourists, the islands are described as having a "rich history" with "picturesque scenery".
+
+### Politics
+
+![](https://github.com/user-attachments/assets/74ae956a-f197-48c9-95aa-40f05bae76ab)
+
+Divorce agreement
+
+Divorce agreements (和離書), functionally equivalent to restraining orders, are utilised on the islands. It is known for its versatile uses: whether the users are spouses, master and servant, lovers, friends, or owner and pet, signing such an agreement would void any disputes while enforcing a 50-meter boundary between signatories. The agreements are generally seen as essential for home life and travel.
+
 ## 友木共島 (You Mu Gong Island)
 [^quizchl]
 
@@ -657,6 +690,7 @@ Explicitly NOT an island that appeared in the show.
 [^2859]: Episode 2859, <https://youtu.be/lKq35rPf62E>
 [^2860]: Episode 2860, <https://youtu.be/hFQlszBO_gk>
 [^2862]: Episode 2862, <https://youtu.be/tgP-TImdzkI>
+[^77t]: Episode 77 (三代同糖), <https://youtu.be/4OYbliIGaDU>
 [^eniwudao]: Episode unknown, <https://www.threads.com/@hey.i.wannabe.a.wannabe/post/DYWt2-Lk8MC>
 [^quizchl]: <https://web.archive.org/web/20260725041127/https://tvb.app.do/quiz_chl>
 [^sohu1]: <https://sohu.com/a/792049076_121836691>
