@@ -601,7 +601,7 @@ Known for its food and entertainment among family tourists, the islands are desc
 
 Divorce agreement
 
-Divorce agreements (和離書), functionally equivalent to restraining orders, are utilised on the islands. It is known for its versatile uses: whether the users are spouses, master and servant, lovers, friends, or owner and pet, signing such an agreement would void any disputes while enforcing a 50-meter boundary between signatories. The agreements are generally seen as essential for home life and travel.
+Divorce agreements (和離書), functionally equivalent to restraining orders, are utilised on the islands. It is known for its versatile uses: whether the users are spouses, master and servant, lovers, friends, or owner and pet, signing such an agreement would void all disputes while enforcing a 50-meter boundary between signatories. The agreements are generally seen as essential for home life and travel.
 
 ## 友木共島 (You Mu Gong Island)
 [^quizchl]
