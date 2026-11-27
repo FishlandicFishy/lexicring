@@ -20,9 +20,13 @@ Probably not the coat of arms of Ng Wong Tat sourced from https://youtu.be/wrT6F
 
 Komodo stamp sourced from https://youtu.be/lJaOhO8JYy0.
 
-Ng Wong Tat (Chinese: 吳旺達; also 吳國[^57]) is an island-state in the South Pacific Ocean, adjacent to [Yu Ji Wu Island](/wiki/tvb_fictional_islands.md#榆計梧島-yu-ji-wu-island)[^1556]. It speaks [the Ng Wong Tat Language](/archival/languages/tvb-fictional-languages.md#ng-wong-tat-language) and Cantonese, occasionally using Arabic in some written contexts[^2642][^2860]. There is at least one hotel and at least one restaurant[^1543]. The life expectancy is about 35 years old.[^2095]
+Ng Wong Tat (Chinese: 吳旺達; also 吳國[^57]) is an island-state in the South Pacific Ocean, adjacent to [Yu Ji Wu Island](/wiki/tvb_fictional_islands.md#榆計梧島-yu-ji-wu-island)[^1556]. There is at least one hotel and at least one restaurant[^1543]. The life expectancy is about 35 years old.[^2095]
 
 In the forest area, the most advanced method of transportation is a wood raft, which tends to detach easily when the rope securing them is gone.[^2084] It is also highly illiterate with very few people practicing calligraphy.[^2095] It also has an unstable s\*\*tcoin named the "吳旺達幣" which has increased in price for a while but then became worthless.[^2242]
+
+### Language
+
+It speaks [the Ng Wong Tat Language](/archival/languages/tvb-fictional-languages.md#ng-wong-tat-language) and Cantonese, occasionally using Arabic in some written contexts[^1552][^2642][^2860].
 
 ### Geography
 
@@ -91,6 +95,8 @@ A civil right chosen via a random lottery draw is stripped during imprisonment. 
 Those who intend to become a high-ranking official must undergo an assessment; as per the "Ng Wong Tat Adventure Regulations" (吳旺達歷奇條例), examiners "have the right to adjust the difficulty level according to the candidate's physical fitness" (at the discretion of the examiner). This has notably been abused by at least one examiner.[^2864]
 
 In 2005, an incident occurred at one of its villages, 愛滋村, where an HIV outbreak occurred; the Ng Wong Tat government does not allow discourse regarding this issue.[^57]
+
+The consumption of Komodo dragons is illegal and liable to death.[^1552]
 
 #### Politics regarding relationships
 
@@ -286,6 +292,7 @@ They have engaged in diplomacy with Ha Duo Er.
 [^513]:  Episode 513, <https://youtu.be/eyj6SJ_NZPI>
 [^1059]: Episode 1059, <https://youtu.be/Ru4jGPQO5MI>
 [^1543]: Episode 1543, <https://youtu.be/nTz-xp42xOo>
+[^1552]: Episode 1552, <https://youtu.be/2-SWf-pF9LQ>
 [^1556]: Episode 1556, <https://youtu.be/wVlo-ccW1zQ>
 [^1567]: Episode 1567, <https://youtu.be/0IxvsUvuIKw>
 [^1574]: Episode 1574, <https://youtu.be/40B0vdrFeV8>
