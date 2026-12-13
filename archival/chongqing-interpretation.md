@@ -85,7 +85,7 @@ Thine eyes did not study physics, o reflection refraction, for thou look like a 
 * The same Physics teacher also told us to ask a "Physics question".
 * He also said that "your eyes didn't study Physics" as it is easily fooled by reflection and refraction.
 * "Geography Buddy" is a parody of another mascot created for the Economics subject; I shall not name it due to it being copyrighted.
-* Cantonese means "I think you're its real-person verson.
+* Cantonese means "I think you are its real-person version".
 
 O calculator, doth not syntax error me: 你真係好 Skibidi.
 
