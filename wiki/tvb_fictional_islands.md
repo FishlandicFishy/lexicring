@@ -21,6 +21,10 @@ The island is said to only have two chefs.
 
 Importing orange products is prohibited by Article 88 of the Supreme Penal Code[^77t], and is liable to being blacklisted from the island[^77t] or even life imprisonment[^0430]. However, tangerines are allowed.
 
+### "A-grade" oranges
+
+1000 oranges labelled as "a-grade" are produced annually and reserved to royalty. However, a stock market crash caused some of the oranges to be auctioned for HK$5,000,000.`[^pending]`
+
 #### Corruption
 
 While nine out of ten prisoners on the island face violent repercussions, paying prisoners were treated differently.[^77t]
